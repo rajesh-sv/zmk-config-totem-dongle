@@ -129,7 +129,7 @@
             bindings = <&kp UNDERSCORE>, <&kp BSLH>;
 
             #binding-cells = <0>;
-            mods = <(MOD_LSFT)>;
+            mods = <(MOD_RSFT)>;
         };
 
         minus_shift_bslh: minus_shift_bslh {
@@ -174,7 +174,7 @@
 
             bindings = <
                         &kp Q           &kp W       &kp F        &kp P        &kp B        &kp J        &kp L            &kp U              &kp Y            &colon_shift_at
-                        &mt LEFT_ALT A  &mt LGUI R  &mt LCTRL S  &mt LSHFT T  &kp G        &kp M        &mt RSHFT N      &mt RCTRL E        &mt RGUI I       &mt RALT O
+                        &mt LEFT_ALT A  &mt LGUI R  &mt LCTRL S  &mt LSHFT T  &kp G        &kp M        &mt RSHFT N      &mt RCTRL E        &mt LGUI I       &mt RALT O
 &underscore_shift_bslh  &kp Z           &kp X       &kp C        &kp D        &kp V        &kp K        &kp H            &comma_shift_hash  &dot_shift_star  &kp FSLH         &sqt_shift_grave
                                                     &lt 3 TAB    &lt 1 SPACE  &lt 2 ESC    &lt 2 ENTER  &lt 1 BACKSPACE  &lt 3 DEL
             >;
