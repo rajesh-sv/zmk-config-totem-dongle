@@ -179,6 +179,32 @@
             hold-trigger-on-release;
             hold-trigger-key-positions = <37 36 35 34 33 32 20 21 10 0 1 11 22 23 12 2 3 4 14 13 24 25>;
         };
+
+        hml_shift: hml_shift {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HML_SHIFT";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <280>;
+            quick-tap-ms = <175>;
+            hold-trigger-on-release;
+            hold-trigger-key-positions = <35 36 37 30 31 19 9 8 18 29 28 17 7 6 16 27 5 15 26 32 33 34>;
+        };
+
+        hmr_shift: hmr_shift {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HMR_SHIFT";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <280>;
+            quick-tap-ms = <175>;
+            flavor = "balanced";
+            hold-trigger-on-release;
+            hold-trigger-key-positions = <37 36 35 34 33 32 20 21 10 0 1 11 22 23 12 2 3 4 14 13 24 25>;
+        };
     };
 
     keymap {
@@ -203,10 +229,10 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-                        &kp Q            &kp W        &kp F         &kp P         &kp B        &kp J        &kp L            &kp U              &kp Y            &colon_shift_at
-                        &hml LEFT_ALT A  &hml LGUI R  &hml LCTRL S  &hml LSHFT T  &kp G        &kp M        &hmr RSHFT N     &hmr RCTRL E       &hmr LGUI I      &hmr RALT O
-&underscore_shift_bslh  &kp Z            &kp X        &kp C         &kp D         &kp V        &kp K        &kp H            &comma_shift_hash  &dot_shift_star  &kp FSLH         &sqt_shift_grave
-                                                      &lt 3 TAB     &lt 1 SPACE   &lt 2 ESC    &lt 2 ENTER  &lt 1 BACKSPACE  &lt 3 DEL
+                        &kp Q            &kp W        &kp F         &kp P               &kp B        &kp J        &kp L               &kp U              &kp Y            &colon_shift_at
+                        &hml LEFT_ALT A  &hml LGUI R  &hml LCTRL S  &hml_shift LSHFT T  &kp G        &kp M        &hmr_shift RSHFT N  &hmr RCTRL E       &hmr LGUI I      &hmr RALT O
+&underscore_shift_bslh  &kp Z            &kp X        &kp C         &kp D               &kp V        &kp K        &kp H               &comma_shift_hash  &dot_shift_star  &kp FSLH         &sqt_shift_grave
+                                                      &lt 3 TAB     &lt 1 SPACE         &lt 2 ESC    &lt 2 ENTER  &lt 1 BACKSPACE     &lt 3 DEL
             >;
         };
 
@@ -229,10 +255,10 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-                   &kp PLUS         &n9_shift_tilde  &n8_shift_pipe   &kp NUMBER_7   &kp ASTRK             &kp AMPS       &kp EXCL       &kp LPAR         &kp RPAR        &kp SEMI
-                   &n0_shift_caret  &kp NUMBER_3     &kp NUMBER_2     &kp NUMBER_1   &equal_shift_equal    &kp PIPE       &hmr LSHFT LT  &hmr LCTRL LBKT  &hmr LGUI RBKT  &hmr LALT GT
-&minus_shift_bslh  &kp PRCNT        &n6_shift_colon  &n5_shift_comma  &n4_shift_dot  &kp FSLH              &kp TILDE      &kp DLLR       &kp LBRC         &kp RBRC        &kp CARET     &kp DQT
-                                                     &kp ENTER        &kp SPACE      &kp BACKSPACE         &kp BACKSPACE  &kp SPACE      &kp ENTER
+                   &kp PLUS         &n9_shift_tilde  &n8_shift_pipe   &kp NUMBER_7   &kp ASTRK             &kp AMPS       &kp EXCL             &kp LPAR         &kp RPAR        &kp SEMI
+                   &n0_shift_caret  &kp NUMBER_3     &kp NUMBER_2     &kp NUMBER_1   &equal_shift_equal    &kp PIPE       &hmr_shift LSHFT LT  &hmr LCTRL LBKT  &hmr LGUI RBKT  &hmr LALT GT
+&minus_shift_bslh  &kp PRCNT        &n6_shift_colon  &n5_shift_comma  &n4_shift_dot  &kp FSLH              &kp TILDE      &kp DLLR             &kp LBRC         &kp RBRC        &kp CARET     &kp DQT
+                                                     &kp ENTER        &kp SPACE      &kp BACKSPACE         &kp BACKSPACE  &kp SPACE            &kp ENTER
             >;
         };
 
