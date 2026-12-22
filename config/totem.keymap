@@ -26,6 +26,11 @@
     };
 
     behaviors {
+        bapp: battery_percentage_printer {
+            compatible = "zmk,behavior-battery-percentage-printer";
+            #binding-cells = <0>;
+        };
+        
         n4_shift_dot: n4_shift_dot {
             compatible = "zmk,behavior-mod-morph";
             label = "N4_SHIFT_DOT";
