@@ -229,9 +229,9 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-                        &kp Q            &kp W        &kp F         &kp P               &kp B        &kp J        &kp L               &kp U              &kp Y            &colon_shift_at
-                        &hml LEFT_ALT A  &hml LGUI R  &hml LCTRL S  &hml_shift LSHFT T  &kp G        &kp M        &hmr_shift RSHFT N  &hmr RCTRL E       &hmr LGUI I      &hmr RALT O
-&underscore_shift_bslh  &kp Z            &kp X        &kp C         &kp D               &kp V        &kp K        &kp H               &comma_shift_hash  &dot_shift_star  &kp FSLH         &sqt_shift_grave
+                        &kp Q        &kp W            &kp F         &kp P               &kp B        &kp J        &kp L               &kp U              &kp Y            &colon_shift_at
+                        &hml LGUI A  &hml LEFT_ALT R  &hml LCTRL S  &hml_shift LSHFT T  &kp G        &kp M        &hmr_shift RSHFT N  &hmr RCTRL E       &hmr LEFT_ALT I  &hmr LGUI O
+&underscore_shift_bslh  &kp Z        &kp X            &kp C         &kp D               &kp V        &kp K        &kp H               &comma_shift_hash  &dot_shift_star  &kp FSLH         &sqt_shift_grave
                                                       &lt 3 TAB     &lt 1 SPACE         &lt 2 ESC    &lt 2 ENTER  &lt 1 BACKSPACE     &lt 3 DEL
             >;
         };
@@ -255,9 +255,9 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-                   &kp PLUS         &n9_shift_tilde  &n8_shift_pipe   &kp NUMBER_7   &kp ASTRK             &kp AMPS       &kp EXCL             &kp LPAR         &kp RPAR        &kp SEMI
-                   &n0_shift_caret  &kp NUMBER_3     &kp NUMBER_2     &kp NUMBER_1   &equal_shift_equal    &kp PIPE       &hmr_shift LSHFT LT  &hmr LCTRL LBKT  &hmr LGUI RBKT  &hmr LALT GT
-&minus_shift_bslh  &kp PRCNT        &n6_shift_colon  &n5_shift_comma  &n4_shift_dot  &kp FSLH              &kp TILDE      &kp DLLR             &kp LBRC         &kp RBRC        &kp CARET     &kp DQT
+                   &kp PLUS         &n9_shift_tilde  &n8_shift_pipe   &kp NUMBER_7   &kp ASTRK             &kp AMPS       &kp EXCL             &kp LPAR         &kp RPAR            &kp SEMI
+                   &n0_shift_caret  &kp NUMBER_3     &kp NUMBER_2     &kp NUMBER_1   &equal_shift_equal    &kp PIPE       &hmr_shift LSHFT LT  &hmr LCTRL LBKT  &hmr LEFT_ALT RBKT  &hmr LGUI GT
+&minus_shift_bslh  &kp PRCNT        &n6_shift_colon  &n5_shift_comma  &n4_shift_dot  &kp FSLH              &kp TILDE      &kp DLLR             &kp LBRC         &kp RBRC            &kp CARET     &kp DQT
                                                      &kp ENTER        &kp SPACE      &kp BACKSPACE         &kp BACKSPACE  &kp SPACE            &kp ENTER
             >;
         };
@@ -282,7 +282,7 @@
 
             bindings = <
        &msc SCRL_LEFT  &msc SCRL_UP  &msc SCRL_DOWN  &msc SCRL_RIGHT  &mkp MB3    &mkp MB1  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT
-       &kp LALT        &kp LGUI      &kp LCTRL       &kp LSHFT        &mkp MB2    &mkp MB5  &kp LEFT        &kp DOWN        &kp UP        &kp RIGHT
+       &kp LGUI        &kp LEFT_ALT  &kp LCTRL       &kp LSHFT        &mkp MB2    &mkp MB5  &kp LEFT        &kp DOWN        &kp UP        &kp RIGHT
 &bapp  &none           &none         &kp DEL         &kp ESC          &kp TAB     &mkp MB4  &kp HOME        &kp PAGE_DOWN   &kp PAGE_UP   &kp END          &bapp
                                      &kp ENTER       &kp SPACE        &kp BSPC    &kp BSPC  &kp SPACE       &kp ENTER
             >;
@@ -308,7 +308,7 @@
 
             bindings = <
        &kp F12  &kp F9  &kp F8      &kp F7    &none          &kp C_NEXT        &kp K_MUTE  &kp C_VOL_DN  &kp C_VOL_UP  &none
-       &kp F10  &kp F3  &kp F2      &kp F1    &none          &kp C_PLAY_PAUSE  &kp LSHFT   &kp LCTRL     &kp LGUI      &kp LALT
+       &kp F10  &kp F3  &kp F2      &kp F1    &none          &kp C_PLAY_PAUSE  &kp LSHFT   &kp LCTRL     &kp LEFT_ALT  &kp LGUI
 &none  &kp F11  &kp F6  &kp F5      &kp F4    &none          &kp C_PREV        &none       &none         &none         &none     &none
                         &sys_reset  &kp CAPS  &bootloader    &bootloader       &none       &sys_reset
             >;
